@@ -1,16 +1,21 @@
-### Hi there 👋
+# phounix
 
-<!--
-**cafrotos/cafrotos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```bash
+$ whoami
+phounix, developer from Vietnam
 
-Here are some ideas to get you started:
+$ cat about.txt
+I build small web apps that solve real problems.
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ☁️ CloudSea Hunt
+**Will there be a sea of clouds at that peak tomorrow morning?**
+
+A forecast for one specific mountain viewpoint in Vietnam, not a whole province. It answers:
+- Is there a sea of clouds?
+- Is the sky above it clear?
+- Which hour between 03:00 and 09:00 is worth going?
+
+Built with TypeScript and Vite. Data from [Open-Meteo](https://open-meteo.com), no backend.
+
+→ [Source code](https://github.com/cafrotos/cloudseaf)
