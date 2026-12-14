@@ -18,4 +18,4 @@ A forecast for one specific mountain viewpoint in Vietnam, not a whole province.
 
 Built with TypeScript and Vite. Data from [Open-Meteo](https://open-meteo.com), no backend.
 
-→ [Source code](https://github.com/cafrotos/cloudseaf)
+→ [Source code](https://github.com/iamphounix/cloudseaf)
